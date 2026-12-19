@@ -5,6 +5,7 @@
 ![License](https://shields.io)
 
 **SYNCHESS** is a retro-styled simultaneous-turn tactical chess game written in pure C using native Win32 GDI, Winsock2, and procedural PCM audio synthesis.
+<img width="781" height="636" alt="SYNCHESS" src="https://github.com/user-attachments/assets/286303c9-b6b5-4e25-bc03-dae2da8222cc" />
 
 Unlike classical turn-based chess, **both players plan and execute their moves simultaneously** on the same tick — leading to mid-board collisions, trajectory interceptions, and mind-game predictions.
 
