@@ -71,5 +71,6 @@ Create a text file inside `sets/` (e.g. `sets/my_set.set`):
 
 ## 👤 Credits
 
-- **Game Design, Engine & Pixel Art:** Papper (2026)
+- **Game Design, Engine & Pixel Art:** Papper
 - **Music:** K.Ramp
+(2026)
