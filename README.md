@@ -1,7 +1,7 @@
 # ♟️ SYNCHESS — 16-Bit Simultaneous Tactical Chess
 
 **SYNCHESS** is a retro-styled simultaneous-turn tactical chess game written in pure C using native Win32 GDI, Winsock2, and procedural PCM audio synthesis.
-<img width="778" height="629" alt="SYNCHESS" src="https://github.com/user-attachments/assets/097bd35e-19a9-4114-a867-aa4c9749a132" />
+<img width="778" height="629" alt="SYNCHESS" src="https://github.com/PapperGilz/SYNCHESS/releases" />
 
 
 Unlike classical turn-based chess, **both players plan and execute their moves simultaneously** on the same tick — leading to mid-board collisions, trajectory interceptions, and mind-game predictions.
@@ -30,7 +30,7 @@ Unlike classical turn-based chess, **both players plan and execute their moves s
 
 ## 🚀 Quick Start (Players)
 
-1. Download **`SYNCHESS-v1.0-win64.zip`** from the [Releases](https://github.comPapperGilz/SYNCHESS/releases) page.
+1. Download **`SYNCHESS-v1.0-win64.zip`** from the [Releases](https://github.com/PapperGilz/SYNCHESS/releases) page.
 2. Extract the archive (keep `SYNCHESS.exe` and the `sets/` folder together).
 3. Run **`SYNCHESS.exe`**.
 
